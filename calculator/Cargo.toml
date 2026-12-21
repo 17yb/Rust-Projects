@@ -4,3 +4,6 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+atoi = "3.1.1"
+factorial = "0.4.0"
+round = "0.1.2"

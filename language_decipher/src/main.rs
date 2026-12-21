@@ -159,6 +159,19 @@ fn is_consistent(words: &[Word], phrases: &[Phrase], pairing: &[usize])-> bool{
     true
 }
 
+fn permutations(n: usize) -> Vec<Vec<usize>> {
+    let mut current: Vec<usize> = Vec::new();
+    let mut used: Vec<bool> = vec![false; n];
+    let mut results: Vec<Vec<usize>> = Vec::new();
+    build(n, &mut current, &mut used, &mut results);
+    results
+}
+
+fn build(n: usize, current: &mut Vec<usize>, used: &mut Vec<bool>, results: &mut Vec<Vec<usize>>) {
+    if current.len() == n {
+        results.push(current.clone())
+    }
+}
 
 #[cfg(test)]
 mod tests {

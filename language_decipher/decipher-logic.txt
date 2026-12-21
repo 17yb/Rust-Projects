@@ -1,0 +1,4 @@
+loop
+- Randomly map each one of each english features to each of the foreign morphemes
+- if it matches correctly - break
+else repeat  
